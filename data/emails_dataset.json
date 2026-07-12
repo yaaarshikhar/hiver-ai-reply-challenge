@@ -1,0 +1,474 @@
+[
+  {
+    "category": "data_export",
+    "subject": "Need to export all Hiver Shared Inbox data before 2026-04-6",
+    "body": "Hello,\n\nWe need a full export of our email threads and analytics from Hiver Shared Inbox before 2026-04-6 for an internal audit. What's the process and how long does it take?\n\nSofia",
+    "reply": "Hi Sofia,\n\nI've started a full data export for your account covering email threads and analytics. It typically takes 24-48 hours to generate, well within your 2026-04-6 deadline, and I'll email you a secure download link as soon as it's ready.\n\nBest,\nSupport Team",
+    "tags": {
+      "deadline": "2026-04-6"
+    },
+    "id": "E059"
+  },
+  {
+    "category": "shipping_delivery",
+    "subject": "Where is my order HV-31894?",
+    "body": "Hi,\n\nI ordered Hiver Automations hardware kit on 2026-02-27 (order HV-31894) and it was supposed to arrive by 2026-05-9. It's been 3 days past that and I haven't received any update.\n\nMarco",
+    "reply": "Hi Marco,\n\nApologies for the delay on order HV-31894. I checked with our logistics partner and there was a regional delay -- your package is now scheduled to arrive by 2026-03-20. I've also added a $10 credit to your account for the inconvenience. You'll get a tracking update by email today.\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-31894",
+      "deadline": "2026-05-9",
+      "date": "2026-02-27"
+    },
+    "id": "E018"
+  },
+  {
+    "category": "bug_report",
+    "subject": "Hiver Chat automation rule stopped working",
+    "body": "Hi team,\n\nOur auto-assignment rule in Hiver Chat was working fine until yesterday, but since 2026-06-17 incoming emails aren't being routed to the right agent anymore. This is affecting our whole 20-person team.\n\nTom",
+    "reply": "Hi Tom,\n\nThanks for the detailed report -- I can confirm there was a brief issue with the automation engine starting 2026-06-17 that affected rule routing for some accounts, including yours. Our engineering team has since fixed it and confirmed your rules are routing correctly again. Could you double check on your end and let us know if anything's still off for your 20-person team?\n\nBest,\nSupport Team",
+    "tags": {
+      "date": "2026-06-17",
+      "seats": "20"
+    },
+    "id": "E030"
+  },
+  {
+    "category": "billing_refund",
+    "subject": "Refund request for Hiver Chat - Order HV-99181",
+    "body": "Hi team,\n\nI was charged twice for my Hiver Chat subscription this month (order HV-99181). Could you please refund the duplicate charge of $149? I've attached my bank statement showing both charges on 2026-04-20.\n\nThanks,\nFatima",
+    "reply": "Hi Fatima,\n\nThanks for flagging this, and sorry for the trouble. I checked order HV-99181 and can confirm you were double-billed $149 on 2026-04-20. I've refunded the duplicate charge -- it should show up on your statement in 3-5 business days. Let me know if it doesn't land by then.\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-99181",
+      "amount": "149",
+      "date": "2026-04-20"
+    },
+    "id": "E005"
+  },
+  {
+    "category": "escalation_complaint",
+    "subject": "Very unhappy with Hiver Analytics support response time",
+    "body": "Hi,\n\nThis is the third time I'm writing in about the same issue with Hiver Analytics and it's been 5 days without resolution. This is affecting our 50-person team's daily work. I need this escalated immediately.\n\nDaniel",
+    "reply": "Hi Daniel,\n\nI'm sorry -- 5 days without resolution isn't acceptable, and I understand the impact on your 50-person team. I've escalated this to our senior support lead, who will personally follow up within 4 hours with a fix or a clear timeline. I'm also flagging the delay internally so this doesn't happen again.\n\nBest,\nSupport Team",
+    "tags": {
+      "days": "5",
+      "seats": "50"
+    },
+    "id": "E045"
+  },
+  {
+    "category": "account_access",
+    "subject": "Can't log in to my Hiver Analytics account",
+    "body": "Hello,\n\nI keep getting an 'invalid credentials' error when logging into Hiver Analytics, even after resetting my password twice today. My email on file is tom@company.com. Can someone help?\n\nThanks,\nTom",
+    "reply": "Hi Tom,\n\nSorry for the login trouble. I see the resets went through on our end, so this looks like a caching issue on Hiver Analytics's side. Could you try logging in from an incognito window? If that still fails, I'll manually reset the account flag and send you a fresh temporary password within the hour.\n\nBest,\nSupport Team",
+    "tags": {},
+    "id": "E019"
+  },
+  {
+    "category": "data_export",
+    "subject": "Need to export all Hiver Automations data before 2026-01-3",
+    "body": "Hello,\n\nWe need a full export of our email threads and analytics from Hiver Automations before 2026-01-3 for an internal audit. What's the process and how long does it take?\n\nFatima",
+    "reply": "Hi Fatima,\n\nI've started a full data export for your account covering email threads and analytics. It typically takes 24-48 hours to generate, well within your 2026-01-3 deadline, and I'll email you a secure download link as soon as it's ready.\n\nBest,\nSupport Team",
+    "tags": {
+      "deadline": "2026-01-3"
+    },
+    "id": "E060"
+  },
+  {
+    "category": "feature_request",
+    "subject": "Feature request: custom SLA timers in Hiver Analytics",
+    "body": "Hello,\n\nOur team of 5 would really benefit from custom SLA timers in Hiver Analytics -- right now we have to do this manually which is slowing us down. Is this on your roadmap?\n\nThanks,\nMarco",
+    "reply": "Hi Marco,\n\nThanks for the suggestion -- custom SLA timers comes up often and I've logged your request with our product team, referencing your 5-person team's use case. It's not on the immediate roadmap, but I'll email you directly if it ships. In the meantime, a workaround some customers use is combining existing automation rules to approximate this.\n\nBest,\nSupport Team",
+    "tags": {
+      "feature": "custom SLA timers",
+      "seats": "5"
+    },
+    "id": "E040"
+  },
+  {
+    "category": "cancellation",
+    "subject": "I want to cancel my Hiver Chat subscription",
+    "body": "Hi,\n\nWe've decided to cancel our Hiver Chat subscription (order HV-52866) effective end of this billing cycle. Please confirm cancellation and let me know if there's anything else I need to do.\n\nRegards,\nRaj",
+    "reply": "Hi Raj,\n\nSorry to see you go. I've scheduled the cancellation for order HV-52866 to take effect at the end of your current billing cycle, so you'll keep access until then and won't be charged again. If you change your mind before then, just reply here and I can reverse it. Would you mind sharing why you're leaving, so we can improve?\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-52866"
+    },
+    "id": "E035"
+  },
+  {
+    "category": "cancellation",
+    "subject": "I want to cancel my Hiver Chat subscription",
+    "body": "Hi,\n\nWe've decided to cancel our Hiver Chat subscription (order HV-12370) effective end of this billing cycle. Please confirm cancellation and let me know if there's anything else I need to do.\n\nRegards,\nSofia",
+    "reply": "Hi Sofia,\n\nSorry to see you go. I've scheduled the cancellation for order HV-12370 to take effect at the end of your current billing cycle, so you'll keep access until then and won't be charged again. If you change your mind before then, just reply here and I can reverse it. Would you mind sharing why you're leaving, so we can improve?\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-12370"
+    },
+    "id": "E033"
+  },
+  {
+    "category": "billing_upgrade",
+    "subject": "Question about upgrading my Hiver Chat plan",
+    "body": "Hello,\n\nWe're currently on the Pro plan for Hiver Chat and want to move to Enterprise for our team of 5 people. What's the price difference and can we prorate the current billing cycle?\n\nRegards,\nAisha",
+    "reply": "Hi Aisha,\n\nHappy to help you move to Enterprise. For 5 seats, Enterprise is billed per seat/month and any upgrade is prorated automatically -- you'll only pay the difference for the remaining days in this cycle. I've sent a plan comparison to your inbox; reply here once you're ready and I'll process the upgrade same day.\n\nBest,\nSupport Team",
+    "tags": {
+      "seats": "5"
+    },
+    "id": "E011"
+  },
+  {
+    "category": "general_inquiry",
+    "subject": "Question about Hiver Shared Inbox integrations",
+    "body": "Hi,\n\nDoes Hiver Shared Inbox integrate with Slack and Salesforce? We're evaluating tools for our 12-person support team and this is a key requirement.\n\nThanks,\nFatima",
+    "reply": "Hi Fatima,\n\nYes -- Hiver Shared Inbox has native integrations for both Slack and Salesforce, so your 12-person team can get ticket alerts in Slack and sync customer records with Salesforce automatically. I'd be happy to set up a quick demo of both if that helps with your evaluation.\n\nBest,\nSupport Team",
+    "tags": {
+      "seats": "12"
+    },
+    "id": "E050"
+  },
+  {
+    "category": "escalation_complaint",
+    "subject": "Very unhappy with Hiver Automations support response time",
+    "body": "Hi,\n\nThis is the third time I'm writing in about the same issue with Hiver Automations and it's been 5 days without resolution. This is affecting our 12-person team's daily work. I need this escalated immediately.\n\nFatima",
+    "reply": "Hi Fatima,\n\nI'm sorry -- 5 days without resolution isn't acceptable, and I understand the impact on your 12-person team. I've escalated this to our senior support lead, who will personally follow up within 4 hours with a fix or a clear timeline. I'm also flagging the delay internally so this doesn't happen again.\n\nBest,\nSupport Team",
+    "tags": {
+      "days": "5",
+      "seats": "12"
+    },
+    "id": "E043"
+  },
+  {
+    "category": "billing_upgrade",
+    "subject": "Question about upgrading my Hiver Chat plan",
+    "body": "Hello,\n\nWe're currently on the Pro plan for Hiver Chat and want to move to Enterprise for our team of 50 people. What's the price difference and can we prorate the current billing cycle?\n\nRegards,\nWei",
+    "reply": "Hi Wei,\n\nHappy to help you move to Enterprise. For 50 seats, Enterprise is billed per seat/month and any upgrade is prorated automatically -- you'll only pay the difference for the remaining days in this cycle. I've sent a plan comparison to your inbox; reply here once you're ready and I'll process the upgrade same day.\n\nBest,\nSupport Team",
+    "tags": {
+      "seats": "50"
+    },
+    "id": "E007"
+  },
+  {
+    "category": "feature_request",
+    "subject": "Feature request: bulk email scheduling in Hiver Analytics",
+    "body": "Hello,\n\nOur team of 5 would really benefit from bulk email scheduling in Hiver Analytics -- right now we have to do this manually which is slowing us down. Is this on your roadmap?\n\nThanks,\nMarco",
+    "reply": "Hi Marco,\n\nThanks for the suggestion -- bulk email scheduling comes up often and I've logged your request with our product team, referencing your 5-person team's use case. It's not on the immediate roadmap, but I'll email you directly if it ships. In the meantime, a workaround some customers use is combining existing automation rules to approximate this.\n\nBest,\nSupport Team",
+    "tags": {
+      "feature": "bulk email scheduling",
+      "seats": "5"
+    },
+    "id": "E038"
+  },
+  {
+    "category": "feature_request",
+    "subject": "Feature request: shared drafts in Hiver Analytics",
+    "body": "Hello,\n\nOur team of 50 would really benefit from shared drafts in Hiver Analytics -- right now we have to do this manually which is slowing us down. Is this on your roadmap?\n\nThanks,\nRaj",
+    "reply": "Hi Raj,\n\nThanks for the suggestion -- shared drafts comes up often and I've logged your request with our product team, referencing your 50-person team's use case. It's not on the immediate roadmap, but I'll email you directly if it ships. In the meantime, a workaround some customers use is combining existing automation rules to approximate this.\n\nBest,\nSupport Team",
+    "tags": {
+      "feature": "shared drafts",
+      "seats": "50"
+    },
+    "id": "E039"
+  },
+  {
+    "category": "cancellation",
+    "subject": "I want to cancel my Hiver Automations subscription",
+    "body": "Hi,\n\nWe've decided to cancel our Hiver Automations subscription (order HV-45641) effective end of this billing cycle. Please confirm cancellation and let me know if there's anything else I need to do.\n\nRegards,\nDaniel",
+    "reply": "Hi Daniel,\n\nSorry to see you go. I've scheduled the cancellation for order HV-45641 to take effect at the end of your current billing cycle, so you'll keep access until then and won't be charged again. If you change your mind before then, just reply here and I can reverse it. Would you mind sharing why you're leaving, so we can improve?\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-45641"
+    },
+    "id": "E034"
+  },
+  {
+    "category": "bug_report",
+    "subject": "Hiver Chat automation rule stopped working",
+    "body": "Hi team,\n\nOur auto-assignment rule in Hiver Chat was working fine until yesterday, but since 2026-06-21 incoming emails aren't being routed to the right agent anymore. This is affecting our whole 12-person team.\n\nRaj",
+    "reply": "Hi Raj,\n\nThanks for the detailed report -- I can confirm there was a brief issue with the automation engine starting 2026-06-21 that affected rule routing for some accounts, including yours. Our engineering team has since fixed it and confirmed your rules are routing correctly again. Could you double check on your end and let us know if anything's still off for your 12-person team?\n\nBest,\nSupport Team",
+    "tags": {
+      "date": "2026-06-21",
+      "seats": "12"
+    },
+    "id": "E025"
+  },
+  {
+    "category": "bug_report",
+    "subject": "Hiver Automations automation rule stopped working",
+    "body": "Hi team,\n\nOur auto-assignment rule in Hiver Automations was working fine until yesterday, but since 2026-05-27 incoming emails aren't being routed to the right agent anymore. This is affecting our whole 12-person team.\n\nPriya",
+    "reply": "Hi Priya,\n\nThanks for the detailed report -- I can confirm there was a brief issue with the automation engine starting 2026-05-27 that affected rule routing for some accounts, including yours. Our engineering team has since fixed it and confirmed your rules are routing correctly again. Could you double check on your end and let us know if anything's still off for your 12-person team?\n\nBest,\nSupport Team",
+    "tags": {
+      "date": "2026-05-27",
+      "seats": "12"
+    },
+    "id": "E027"
+  },
+  {
+    "category": "billing_refund",
+    "subject": "Refund request for Hiver Chat - Order HV-64810",
+    "body": "Hi team,\n\nI was charged twice for my Hiver Chat subscription this month (order HV-64810). Could you please refund the duplicate charge of $19? I've attached my bank statement showing both charges on 2026-02-12.\n\nThanks,\nDaniel",
+    "reply": "Hi Daniel,\n\nThanks for flagging this, and sorry for the trouble. I checked order HV-64810 and can confirm you were double-billed $19 on 2026-02-12. I've refunded the duplicate charge -- it should show up on your statement in 3-5 business days. Let me know if it doesn't land by then.\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-64810",
+      "amount": "19",
+      "date": "2026-02-12"
+    },
+    "id": "E002"
+  },
+  {
+    "category": "escalation_complaint",
+    "subject": "Very unhappy with Hiver Shared Inbox support response time",
+    "body": "Hi,\n\nThis is the third time I'm writing in about the same issue with Hiver Shared Inbox and it's been 10 days without resolution. This is affecting our 5-person team's daily work. I need this escalated immediately.\n\nMarco",
+    "reply": "Hi Marco,\n\nI'm sorry -- 10 days without resolution isn't acceptable, and I understand the impact on your 5-person team. I've escalated this to our senior support lead, who will personally follow up within 4 hours with a fix or a clear timeline. I'm also flagging the delay internally so this doesn't happen again.\n\nBest,\nSupport Team",
+    "tags": {
+      "days": "10",
+      "seats": "5"
+    },
+    "id": "E048"
+  },
+  {
+    "category": "feature_request",
+    "subject": "Feature request: custom SLA timers in Hiver Analytics",
+    "body": "Hello,\n\nOur team of 12 would really benefit from custom SLA timers in Hiver Analytics -- right now we have to do this manually which is slowing us down. Is this on your roadmap?\n\nThanks,\nElena",
+    "reply": "Hi Elena,\n\nThanks for the suggestion -- custom SLA timers comes up often and I've logged your request with our product team, referencing your 12-person team's use case. It's not on the immediate roadmap, but I'll email you directly if it ships. In the meantime, a workaround some customers use is combining existing automation rules to approximate this.\n\nBest,\nSupport Team",
+    "tags": {
+      "feature": "custom SLA timers",
+      "seats": "12"
+    },
+    "id": "E037"
+  },
+  {
+    "category": "shipping_delivery",
+    "subject": "Where is my order HV-31160?",
+    "body": "Hi,\n\nI ordered Hiver Chat hardware kit on 2026-01-16 (order HV-31160) and it was supposed to arrive by 2026-05-6. It's been 3 days past that and I haven't received any update.\n\nMarco",
+    "reply": "Hi Marco,\n\nApologies for the delay on order HV-31160. I checked with our logistics partner and there was a regional delay -- your package is now scheduled to arrive by 2026-02-18. I've also added a $10 credit to your account for the inconvenience. You'll get a tracking update by email today.\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-31160",
+      "deadline": "2026-05-6",
+      "date": "2026-01-16"
+    },
+    "id": "E017"
+  },
+  {
+    "category": "account_access",
+    "subject": "Can't log in to my Hiver Analytics account",
+    "body": "Hello,\n\nI keep getting an 'invalid credentials' error when logging into Hiver Analytics, even after resetting my password twice today. My email on file is raj@company.com. Can someone help?\n\nThanks,\nRaj",
+    "reply": "Hi Raj,\n\nSorry for the login trouble. I see the resets went through on our end, so this looks like a caching issue on Hiver Analytics's side. Could you try logging in from an incognito window? If that still fails, I'll manually reset the account flag and send you a fresh temporary password within the hour.\n\nBest,\nSupport Team",
+    "tags": {},
+    "id": "E024"
+  },
+  {
+    "category": "escalation_complaint",
+    "subject": "Very unhappy with Hiver Analytics support response time",
+    "body": "Hi,\n\nThis is the third time I'm writing in about the same issue with Hiver Analytics and it's been 5 days without resolution. This is affecting our 5-person team's daily work. I need this escalated immediately.\n\nPriya",
+    "reply": "Hi Priya,\n\nI'm sorry -- 5 days without resolution isn't acceptable, and I understand the impact on your 5-person team. I've escalated this to our senior support lead, who will personally follow up within 4 hours with a fix or a clear timeline. I'm also flagging the delay internally so this doesn't happen again.\n\nBest,\nSupport Team",
+    "tags": {
+      "days": "5",
+      "seats": "5"
+    },
+    "id": "E047"
+  },
+  {
+    "category": "account_access",
+    "subject": "Can't log in to my Hiver Shared Inbox account",
+    "body": "Hello,\n\nI keep getting an 'invalid credentials' error when logging into Hiver Shared Inbox, even after resetting my password twice today. My email on file is sofia@company.com. Can someone help?\n\nThanks,\nSofia",
+    "reply": "Hi Sofia,\n\nSorry for the login trouble. I see the resets went through on our end, so this looks like a caching issue on Hiver Shared Inbox's side. Could you try logging in from an incognito window? If that still fails, I'll manually reset the account flag and send you a fresh temporary password within the hour.\n\nBest,\nSupport Team",
+    "tags": {},
+    "id": "E021"
+  },
+  {
+    "category": "escalation_complaint",
+    "subject": "Very unhappy with Hiver Chat support response time",
+    "body": "Hi,\n\nThis is the third time I'm writing in about the same issue with Hiver Chat and it's been 4 days without resolution. This is affecting our 12-person team's daily work. I need this escalated immediately.\n\nRaj",
+    "reply": "Hi Raj,\n\nI'm sorry -- 4 days without resolution isn't acceptable, and I understand the impact on your 12-person team. I've escalated this to our senior support lead, who will personally follow up within 4 hours with a fix or a clear timeline. I'm also flagging the delay internally so this doesn't happen again.\n\nBest,\nSupport Team",
+    "tags": {
+      "days": "4",
+      "seats": "12"
+    },
+    "id": "E046"
+  },
+  {
+    "category": "general_inquiry",
+    "subject": "Question about Hiver Analytics integrations",
+    "body": "Hi,\n\nDoes Hiver Analytics integrate with Slack and Salesforce? We're evaluating tools for our 12-person support team and this is a key requirement.\n\nThanks,\nTom",
+    "reply": "Hi Tom,\n\nYes -- Hiver Analytics has native integrations for both Slack and Salesforce, so your 12-person team can get ticket alerts in Slack and sync customer records with Salesforce automatically. I'd be happy to set up a quick demo of both if that helps with your evaluation.\n\nBest,\nSupport Team",
+    "tags": {
+      "seats": "12"
+    },
+    "id": "E053"
+  },
+  {
+    "category": "general_inquiry",
+    "subject": "Question about Hiver Analytics integrations",
+    "body": "Hi,\n\nDoes Hiver Analytics integrate with Slack and Salesforce? We're evaluating tools for our 35-person support team and this is a key requirement.\n\nThanks,\nAisha",
+    "reply": "Hi Aisha,\n\nYes -- Hiver Analytics has native integrations for both Slack and Salesforce, so your 35-person team can get ticket alerts in Slack and sync customer records with Salesforce automatically. I'd be happy to set up a quick demo of both if that helps with your evaluation.\n\nBest,\nSupport Team",
+    "tags": {
+      "seats": "35"
+    },
+    "id": "E054"
+  },
+  {
+    "category": "billing_upgrade",
+    "subject": "Question about upgrading my Hiver Automations plan",
+    "body": "Hello,\n\nWe're currently on the Pro plan for Hiver Automations and want to move to Enterprise for our team of 20 people. What's the price difference and can we prorate the current billing cycle?\n\nRegards,\nWei",
+    "reply": "Hi Wei,\n\nHappy to help you move to Enterprise. For 20 seats, Enterprise is billed per seat/month and any upgrade is prorated automatically -- you'll only pay the difference for the remaining days in this cycle. I've sent a plan comparison to your inbox; reply here once you're ready and I'll process the upgrade same day.\n\nBest,\nSupport Team",
+    "tags": {
+      "seats": "20"
+    },
+    "id": "E012"
+  },
+  {
+    "category": "billing_refund",
+    "subject": "Refund request for Hiver Automations - Order HV-78838",
+    "body": "Hi team,\n\nI was charged twice for my Hiver Automations subscription this month (order HV-78838). Could you please refund the duplicate charge of $99? I've attached my bank statement showing both charges on 2026-03-24.\n\nThanks,\nDaniel",
+    "reply": "Hi Daniel,\n\nThanks for flagging this, and sorry for the trouble. I checked order HV-78838 and can confirm you were double-billed $99 on 2026-03-24. I've refunded the duplicate charge -- it should show up on your statement in 3-5 business days. Let me know if it doesn't land by then.\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-78838",
+      "amount": "99",
+      "date": "2026-03-24"
+    },
+    "id": "E006"
+  },
+  {
+    "category": "shipping_delivery",
+    "subject": "Where is my order HV-26101?",
+    "body": "Hi,\n\nI ordered Hiver Chat hardware kit on 2026-04-24 (order HV-26101) and it was supposed to arrive by 2026-04-8. It's been 3 days past that and I haven't received any update.\n\nAisha",
+    "reply": "Hi Aisha,\n\nApologies for the delay on order HV-26101. I checked with our logistics partner and there was a regional delay -- your package is now scheduled to arrive by 2026-03-11. I've also added a $10 credit to your account for the inconvenience. You'll get a tracking update by email today.\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-26101",
+      "deadline": "2026-04-8",
+      "date": "2026-04-24"
+    },
+    "id": "E016"
+  },
+  {
+    "category": "shipping_delivery",
+    "subject": "Where is my order HV-69853?",
+    "body": "Hi,\n\nI ordered Hiver Shared Inbox hardware kit on 2026-04-22 (order HV-69853) and it was supposed to arrive by 2026-04-7. It's been 3 days past that and I haven't received any update.\n\nElena",
+    "reply": "Hi Elena,\n\nApologies for the delay on order HV-69853. I checked with our logistics partner and there was a regional delay -- your package is now scheduled to arrive by 2026-01-17. I've also added a $10 credit to your account for the inconvenience. You'll get a tracking update by email today.\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-69853",
+      "deadline": "2026-04-7",
+      "date": "2026-04-22"
+    },
+    "id": "E013"
+  },
+  {
+    "category": "data_export",
+    "subject": "Need to export all Hiver Shared Inbox data before 2026-02-5",
+    "body": "Hello,\n\nWe need a full export of our email threads and analytics from Hiver Shared Inbox before 2026-02-5 for an internal audit. What's the process and how long does it take?\n\nDaniel",
+    "reply": "Hi Daniel,\n\nI've started a full data export for your account covering email threads and analytics. It typically takes 24-48 hours to generate, well within your 2026-02-5 deadline, and I'll email you a secure download link as soon as it's ready.\n\nBest,\nSupport Team",
+    "tags": {
+      "deadline": "2026-02-5"
+    },
+    "id": "E057"
+  },
+  {
+    "category": "billing_upgrade",
+    "subject": "Question about upgrading my Hiver Shared Inbox plan",
+    "body": "Hello,\n\nWe're currently on the Pro plan for Hiver Shared Inbox and want to move to Enterprise for our team of 12 people. What's the price difference and can we prorate the current billing cycle?\n\nRegards,\nAisha",
+    "reply": "Hi Aisha,\n\nHappy to help you move to Enterprise. For 12 seats, Enterprise is billed per seat/month and any upgrade is prorated automatically -- you'll only pay the difference for the remaining days in this cycle. I've sent a plan comparison to your inbox; reply here once you're ready and I'll process the upgrade same day.\n\nBest,\nSupport Team",
+    "tags": {
+      "seats": "12"
+    },
+    "id": "E009"
+  },
+  {
+    "category": "bug_report",
+    "subject": "Hiver Shared Inbox automation rule stopped working",
+    "body": "Hi team,\n\nOur auto-assignment rule in Hiver Shared Inbox was working fine until yesterday, but since 2026-05-10 incoming emails aren't being routed to the right agent anymore. This is affecting our whole 50-person team.\n\nPriya",
+    "reply": "Hi Priya,\n\nThanks for the detailed report -- I can confirm there was a brief issue with the automation engine starting 2026-05-10 that affected rule routing for some accounts, including yours. Our engineering team has since fixed it and confirmed your rules are routing correctly again. Could you double check on your end and let us know if anything's still off for your 50-person team?\n\nBest,\nSupport Team",
+    "tags": {
+      "date": "2026-05-10",
+      "seats": "50"
+    },
+    "id": "E028"
+  },
+  {
+    "category": "data_export",
+    "subject": "Need to export all Hiver Chat data before 2026-03-1",
+    "body": "Hello,\n\nWe need a full export of our email threads and analytics from Hiver Chat before 2026-03-1 for an internal audit. What's the process and how long does it take?\n\nWei",
+    "reply": "Hi Wei,\n\nI've started a full data export for your account covering email threads and analytics. It typically takes 24-48 hours to generate, well within your 2026-03-1 deadline, and I'll email you a secure download link as soon as it's ready.\n\nBest,\nSupport Team",
+    "tags": {
+      "deadline": "2026-03-1"
+    },
+    "id": "E055"
+  },
+  {
+    "category": "general_inquiry",
+    "subject": "Question about Hiver Automations integrations",
+    "body": "Hi,\n\nDoes Hiver Automations integrate with Slack and Salesforce? We're evaluating tools for our 20-person support team and this is a key requirement.\n\nThanks,\nDaniel",
+    "reply": "Hi Daniel,\n\nYes -- Hiver Automations has native integrations for both Slack and Salesforce, so your 20-person team can get ticket alerts in Slack and sync customer records with Salesforce automatically. I'd be happy to set up a quick demo of both if that helps with your evaluation.\n\nBest,\nSupport Team",
+    "tags": {
+      "seats": "20"
+    },
+    "id": "E049"
+  },
+  {
+    "category": "account_access",
+    "subject": "Can't log in to my Hiver Shared Inbox account",
+    "body": "Hello,\n\nI keep getting an 'invalid credentials' error when logging into Hiver Shared Inbox, even after resetting my password twice today. My email on file is aisha@company.com. Can someone help?\n\nThanks,\nAisha",
+    "reply": "Hi Aisha,\n\nSorry for the login trouble. I see the resets went through on our end, so this looks like a caching issue on Hiver Shared Inbox's side. Could you try logging in from an incognito window? If that still fails, I'll manually reset the account flag and send you a fresh temporary password within the hour.\n\nBest,\nSupport Team",
+    "tags": {},
+    "id": "E022"
+  },
+  {
+    "category": "bug_report",
+    "subject": "Hiver Chat automation rule stopped working",
+    "body": "Hi team,\n\nOur auto-assignment rule in Hiver Chat was working fine until yesterday, but since 2026-06-26 incoming emails aren't being routed to the right agent anymore. This is affecting our whole 12-person team.\n\nSofia",
+    "reply": "Hi Sofia,\n\nThanks for the detailed report -- I can confirm there was a brief issue with the automation engine starting 2026-06-26 that affected rule routing for some accounts, including yours. Our engineering team has since fixed it and confirmed your rules are routing correctly again. Could you double check on your end and let us know if anything's still off for your 12-person team?\n\nBest,\nSupport Team",
+    "tags": {
+      "date": "2026-06-26",
+      "seats": "12"
+    },
+    "id": "E029"
+  },
+  {
+    "category": "shipping_delivery",
+    "subject": "Where is my order HV-90443?",
+    "body": "Hi,\n\nI ordered Hiver Automations hardware kit on 2026-01-16 (order HV-90443) and it was supposed to arrive by 2026-05-7. It's been 3 days past that and I haven't received any update.\n\nDaniel",
+    "reply": "Hi Daniel,\n\nApologies for the delay on order HV-90443. I checked with our logistics partner and there was a regional delay -- your package is now scheduled to arrive by 2026-02-20. I've also added a $10 credit to your account for the inconvenience. You'll get a tracking update by email today.\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-90443",
+      "deadline": "2026-05-7",
+      "date": "2026-01-16"
+    },
+    "id": "E015"
+  },
+  {
+    "category": "cancellation",
+    "subject": "I want to cancel my Hiver Shared Inbox subscription",
+    "body": "Hi,\n\nWe've decided to cancel our Hiver Shared Inbox subscription (order HV-89715) effective end of this billing cycle. Please confirm cancellation and let me know if there's anything else I need to do.\n\nRegards,\nMarco",
+    "reply": "Hi Marco,\n\nSorry to see you go. I've scheduled the cancellation for order HV-89715 to take effect at the end of your current billing cycle, so you'll keep access until then and won't be charged again. If you change your mind before then, just reply here and I can reverse it. Would you mind sharing why you're leaving, so we can improve?\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-89715"
+    },
+    "id": "E036"
+  },
+  {
+    "category": "cancellation",
+    "subject": "I want to cancel my Hiver Chat subscription",
+    "body": "Hi,\n\nWe've decided to cancel our Hiver Chat subscription (order HV-54448) effective end of this billing cycle. Please confirm cancellation and let me know if there's anything else I need to do.\n\nRegards,\nTom",
+    "reply": "Hi Tom,\n\nSorry to see you go. I've scheduled the cancellation for order HV-54448 to take effect at the end of your current billing cycle, so you'll keep access until then and won't be charged again. If you change your mind before then, just reply here and I can reverse it. Would you mind sharing why you're leaving, so we can improve?\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-54448"
+    },
+    "id": "E032"
+  },
+  {
+    "category": "general_inquiry",
+    "subject": "Question about Hiver Shared Inbox integrations",
+    "body": "Hi,\n\nDoes Hiver Shared Inbox integrate with Slack and Salesforce? We're evaluating tools for our 5-person support team and this is a key requirement.\n\nThanks,\nSofia",
+    "reply": "Hi Sofia,\n\nYes -- Hiver Shared Inbox has native integrations for both Slack and Salesforce, so your 5-person team can get ticket alerts in Slack and sync customer records with Salesforce automatically. I'd be happy to set up a quick demo of both if that helps with your evaluation.\n\nBest,\nSupport Team",
+    "tags": {
+      "seats": "5"
+    },
+    "id": "E052"
+  },
+  {
+    "category": "data_export",
+    "subject": "Need to export all Hiver Shared Inbox data before 2026-02-2",
+    "body": "Hello,\n\nWe need a full export of our email threads and analytics from Hiver Shared Inbox before 2026-02-2 for an internal audit. What's the process and how long does it take?\n\nTom",
+    "reply": "Hi Tom,\n\nI've started a full data export for your account covering email threads and analytics. It typically takes 24-48 hours to generate, well within your 2026-02-2 deadline, and I'll email you a secure download link as soon as it's ready.\n\nBest,\nSupport Team",
+    "tags": {
+      "deadline": "2026-02-2"
+    },
+    "id": "E058"
+  }
+]

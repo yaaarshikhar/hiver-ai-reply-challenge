@@ -1,0 +1,474 @@
+{
+  "overall": {
+    "n_responses": 15,
+    "overall_composite_score": 0.809,
+    "min_score": 0.592,
+    "max_score": 0.9,
+    "stdev": 0.098,
+    "category_averages": {
+      "general_inquiry": 0.838,
+      "billing_refund": 0.85,
+      "billing_upgrade": 0.788,
+      "feature_request": 0.746,
+      "data_export": 0.9,
+      "escalation_complaint": 0.612,
+      "shipping_delivery": 0.808,
+      "bug_report": 0.8,
+      "account_access": 0.829,
+      "cancellation": 0.9
+    },
+    "generation_mode": "mock"
+  },
+  "per_response": [
+    {
+      "id": "E051",
+      "category": "general_inquiry",
+      "subject": "Question about Hiver Chat integrations",
+      "incoming_email": "Hi,\n\nDoes Hiver Chat integrate with Slack and Salesforce? We're evaluating tools for our 20-person support team and this is a key requirement.\n\nThanks,\nPriya",
+      "reference_reply": "Hi Priya,\n\nYes -- Hiver Chat has native integrations for both Slack and Salesforce, so your 20-person team can get ticket alerts in Slack and sync customer records with Salesforce automatically. I'd be happy to set up a quick demo of both if that helps with your evaluation.\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Priya,\n\nYes -- Hiver Automations has native integrations for both Slack and Salesforce, so your 20-person team can get ticket alerts in Slack and sync customer records with Salesforce automatically. I'd be happy to set up a quick demo of both if that helps with your evaluation.\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E049",
+        "E053",
+        "E054"
+      ],
+      "fact_coverage": 1.0,
+      "semantic_similarity": 0.959,
+      "llm_judge": {
+        "scores": {
+          "relevance": 4,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 2
+        },
+        "average_1_5": 3.8,
+        "normalized_0_1": 0.7,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.838
+    },
+    {
+      "id": "E003",
+      "category": "billing_refund",
+      "subject": "Refund request for Hiver Chat - Order HV-16499",
+      "incoming_email": "Hi team,\n\nI was charged twice for my Hiver Chat subscription this month (order HV-16499). Could you please refund the duplicate charge of $29? I've attached my bank statement showing both charges on 2026-01-27.\n\nThanks,\nPriya",
+      "reference_reply": "Hi Priya,\n\nThanks for flagging this, and sorry for the trouble. I checked order HV-16499 and can confirm you were double-billed $29 on 2026-01-27. I've refunded the duplicate charge -- it should show up on your statement in 3-5 business days. Let me know if it doesn't land by then.\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Priya,\n\nThanks for flagging this, and sorry for the trouble. I checked order HV-16499 and can confirm you were double-billed $29 on 2026-01-27. I've refunded the duplicate charge -- it should show up on your statement in 3-5 business days. Let me know if it doesn't land by then.\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E002",
+        "E005",
+        "E006"
+      ],
+      "fact_coverage": 1.0,
+      "semantic_similarity": 1.0,
+      "llm_judge": {
+        "scores": {
+          "relevance": 2,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 4
+        },
+        "average_1_5": 3.8,
+        "normalized_0_1": 0.7,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.85
+    },
+    {
+      "id": "E010",
+      "category": "billing_upgrade",
+      "subject": "Question about upgrading my Hiver Chat plan",
+      "incoming_email": "Hello,\n\nWe're currently on the Pro plan for Hiver Chat and want to move to Enterprise for our team of 50 people. What's the price difference and can we prorate the current billing cycle?\n\nRegards,\nTom",
+      "reference_reply": "Hi Tom,\n\nHappy to help you move to Enterprise. For 50 seats, Enterprise is billed per seat/month and any upgrade is prorated automatically -- you'll only pay the difference for the remaining days in this cycle. I've sent a plan comparison to your inbox; reply here once you're ready and I'll process the upgrade same day.\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Tom,\n\nHappy to help you move to Enterprise. For 50 seats, Enterprise is billed per seat/month and any upgrade is prorated automatically -- you'll only pay the difference for the remaining days in this cycle. I've sent a plan comparison to your inbox; reply here once you're ready and I'll process the upgrade same day.\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E007",
+        "E011",
+        "E012"
+      ],
+      "fact_coverage": 1.0,
+      "semantic_similarity": 1.0,
+      "llm_judge": {
+        "scores": {
+          "relevance": 4,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 4
+        },
+        "average_1_5": 4.2,
+        "normalized_0_1": 0.8,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.9
+    },
+    {
+      "id": "E042",
+      "category": "feature_request",
+      "subject": "Feature request: custom SLA timers in Hiver Analytics",
+      "incoming_email": "Hello,\n\nOur team of 12 would really benefit from custom SLA timers in Hiver Analytics -- right now we have to do this manually which is slowing us down. Is this on your roadmap?\n\nThanks,\nWei",
+      "reference_reply": "Hi Wei,\n\nThanks for the suggestion -- custom SLA timers comes up often and I've logged your request with our product team, referencing your 12-person team's use case. It's not on the immediate roadmap, but I'll email you directly if it ships. In the meantime, a workaround some customers use is combining existing automation rules to approximate this.\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Wei,\n\nThanks for the suggestion -- custom SLA timers comes up often and I've logged your request with our product team, referencing your 12-person team's use case. It's not on the immediate roadmap, but I'll email you directly if it ships. In the meantime, a workaround some customers use is combining existing automation rules to approximate this.\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E037",
+        "E040",
+        "E039"
+      ],
+      "fact_coverage": 1.0,
+      "semantic_similarity": 1.0,
+      "llm_judge": {
+        "scores": {
+          "relevance": 4,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 4
+        },
+        "average_1_5": 4.2,
+        "normalized_0_1": 0.8,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.9
+    },
+    {
+      "id": "E056",
+      "category": "data_export",
+      "subject": "Need to export all Hiver Automations data before 2026-04-2",
+      "incoming_email": "Hello,\n\nWe need a full export of our email threads and analytics from Hiver Automations before 2026-04-2 for an internal audit. What's the process and how long does it take?\n\nPriya",
+      "reference_reply": "Hi Priya,\n\nI've started a full data export for your account covering email threads and analytics. It typically takes 24-48 hours to generate, well within your 2026-04-2 deadline, and I'll email you a secure download link as soon as it's ready.\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Priya,\n\nI've started a full data export for your account covering email threads and analytics. It typically takes 24-48 hours to generate, well within your 2026-04-2 deadline, and I'll email you a secure download link as soon as it's ready.\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E059",
+        "E060",
+        "E055"
+      ],
+      "fact_coverage": 1.0,
+      "semantic_similarity": 1.0,
+      "llm_judge": {
+        "scores": {
+          "relevance": 4,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 4
+        },
+        "average_1_5": 4.2,
+        "normalized_0_1": 0.8,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.9
+    },
+    {
+      "id": "E001",
+      "category": "billing_refund",
+      "subject": "Refund request for Hiver Analytics - Order HV-61750",
+      "incoming_email": "Hi team,\n\nI was charged twice for my Hiver Analytics subscription this month (order HV-61750). Could you please refund the duplicate charge of $19? I've attached my bank statement showing both charges on 2026-01-27.\n\nThanks,\nAisha",
+      "reference_reply": "Hi Aisha,\n\nThanks for flagging this, and sorry for the trouble. I checked order HV-61750 and can confirm you were double-billed $19 on 2026-01-27. I've refunded the duplicate charge -- it should show up on your statement in 3-5 business days. Let me know if it doesn't land by then.\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Aisha,\n\nThanks for flagging this, and sorry for the trouble. I checked order HV-61750 and can confirm you were double-billed $19 on 2026-01-27. I've refunded the duplicate charge -- it should show up on your statement in 3-5 business days. Let me know if it doesn't land by then.\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E002",
+        "E005",
+        "E006"
+      ],
+      "fact_coverage": 1.0,
+      "semantic_similarity": 1.0,
+      "llm_judge": {
+        "scores": {
+          "relevance": 2,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 4
+        },
+        "average_1_5": 3.8,
+        "normalized_0_1": 0.7,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.85
+    },
+    {
+      "id": "E044",
+      "category": "escalation_complaint",
+      "subject": "Very unhappy with Hiver Shared Inbox support response time",
+      "incoming_email": "Hi,\n\nThis is the third time I'm writing in about the same issue with Hiver Shared Inbox and it's been 7 days without resolution. This is affecting our 20-person team's daily work. I need this escalated immediately.\n\nPriya",
+      "reference_reply": "Hi Priya,\n\nI'm sorry -- 7 days without resolution isn't acceptable, and I understand the impact on your 20-person team. I've escalated this to our senior support lead, who will personally follow up within 4 hours with a fix or a clear timeline. I'm also flagging the delay internally so this doesn't happen again.\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Priya,\n\nI'm sorry -- 10 days without resolution isn't acceptable, and I understand the impact on your 5-person team. I've escalated this to our senior support lead, who will personally follow up within 4 hours with a fix or a clear timeline. I'm also flagging the delay internally so this doesn't happen again.\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E048",
+        "E047",
+        "E046"
+      ],
+      "fact_coverage": 0.0,
+      "semantic_similarity": 0.872,
+      "llm_judge": {
+        "scores": {
+          "relevance": 2,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 4
+        },
+        "average_1_5": 3.8,
+        "normalized_0_1": 0.7,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.612
+    },
+    {
+      "id": "E014",
+      "category": "shipping_delivery",
+      "subject": "Where is my order HV-67753?",
+      "incoming_email": "Hi,\n\nI ordered Hiver Analytics hardware kit on 2026-01-20 (order HV-67753) and it was supposed to arrive by 2026-05-1. It's been 3 days past that and I haven't received any update.\n\nDaniel",
+      "reference_reply": "Hi Daniel,\n\nApologies for the delay on order HV-67753. I checked with our logistics partner and there was a regional delay -- your package is now scheduled to arrive by 2026-01-10. I've also added a $10 credit to your account for the inconvenience. You'll get a tracking update by email today.\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Daniel,\n\nApologies for the delay on order HV-67753. I checked with our logistics partner and there was a regional delay -- your package is now scheduled to arrive by 2026-01-20. I've also added a $10 credit to your account for the inconvenience. You'll get a tracking update by email today.\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E015",
+        "E017",
+        "E018"
+      ],
+      "fact_coverage": 0.667,
+      "semantic_similarity": 0.916,
+      "llm_judge": {
+        "scores": {
+          "relevance": 4,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 4
+        },
+        "average_1_5": 4.2,
+        "normalized_0_1": 0.8,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.808
+    },
+    {
+      "id": "E026",
+      "category": "bug_report",
+      "subject": "Hiver Shared Inbox automation rule stopped working",
+      "incoming_email": "Hi team,\n\nOur auto-assignment rule in Hiver Shared Inbox was working fine until yesterday, but since 2026-05-10 incoming emails aren't being routed to the right agent anymore. This is affecting our whole 50-person team.\n\nRaj",
+      "reference_reply": "Hi Raj,\n\nThanks for the detailed report -- I can confirm there was a brief issue with the automation engine starting 2026-05-10 that affected rule routing for some accounts, including yours. Our engineering team has since fixed it and confirmed your rules are routing correctly again. Could you double check on your end and let us know if anything's still off for your 50-person team?\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Raj,\n\nThanks for the detailed report -- I can confirm there was a brief issue with the automation engine starting 2026-05-10 that affected rule routing for some accounts, including yours. Our engineering team has since fixed it and confirmed your rules are routing correctly again. Could you double check on your end and let us know if anything's still off for your 50-person team?\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E028",
+        "E025",
+        "E027"
+      ],
+      "fact_coverage": 1.0,
+      "semantic_similarity": 1.0,
+      "llm_judge": {
+        "scores": {
+          "relevance": 2,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 2
+        },
+        "average_1_5": 3.4,
+        "normalized_0_1": 0.6,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.8
+    },
+    {
+      "id": "E008",
+      "category": "billing_upgrade",
+      "subject": "Question about upgrading my Hiver Shared Inbox plan",
+      "incoming_email": "Hello,\n\nWe're currently on the Pro plan for Hiver Shared Inbox and want to move to Enterprise for our team of 35 people. What's the price difference and can we prorate the current billing cycle?\n\nRegards,\nSofia",
+      "reference_reply": "Hi Sofia,\n\nHappy to help you move to Enterprise. For 35 seats, Enterprise is billed per seat/month and any upgrade is prorated automatically -- you'll only pay the difference for the remaining days in this cycle. I've sent a plan comparison to your inbox; reply here once you're ready and I'll process the upgrade same day.\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Sofia,\n\nHappy to help you move to Enterprise. For 12 seats, Enterprise is billed per seat/month and any upgrade is prorated automatically -- you'll only pay the difference for the remaining days in this cycle. I've sent a plan comparison to your inbox; reply here once you're ready and I'll process the upgrade same day.\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E009",
+        "E011",
+        "E007"
+      ],
+      "fact_coverage": 0.0,
+      "semantic_similarity": 0.923,
+      "llm_judge": {
+        "scores": {
+          "relevance": 4,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 4
+        },
+        "average_1_5": 4.2,
+        "normalized_0_1": 0.8,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.677
+    },
+    {
+      "id": "E020",
+      "category": "account_access",
+      "subject": "Can't log in to my Hiver Automations account",
+      "incoming_email": "Hello,\n\nI keep getting an 'invalid credentials' error when logging into Hiver Automations, even after resetting my password twice today. My email on file is elena@company.com. Can someone help?\n\nThanks,\nElena",
+      "reference_reply": "Hi Elena,\n\nSorry for the login trouble. I see the resets went through on our end, so this looks like a caching issue on Hiver Automations's side. Could you try logging in from an incognito window? If that still fails, I'll manually reset the account flag and send you a fresh temporary password within the hour.\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Elena,\n\nSorry for the login trouble. I see the resets went through on our end, so this looks like a caching issue on Hiver Analytics's side. Could you try logging in from an incognito window? If that still fails, I'll manually reset the account flag and send you a fresh temporary password within the hour.\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E024",
+        "E019",
+        "E021"
+      ],
+      "fact_coverage": 1.0,
+      "semantic_similarity": 0.941,
+      "llm_judge": {
+        "scores": {
+          "relevance": 2,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 4
+        },
+        "average_1_5": 3.8,
+        "normalized_0_1": 0.7,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.832
+    },
+    {
+      "id": "E023",
+      "category": "account_access",
+      "subject": "Can't log in to my Hiver Analytics account",
+      "incoming_email": "Hello,\n\nI keep getting an 'invalid credentials' error when logging into Hiver Analytics, even after resetting my password twice today. My email on file is sofia@company.com. Can someone help?\n\nThanks,\nSofia",
+      "reference_reply": "Hi Sofia,\n\nSorry for the login trouble. I see the resets went through on our end, so this looks like a caching issue on Hiver Analytics's side. Could you try logging in from an incognito window? If that still fails, I'll manually reset the account flag and send you a fresh temporary password within the hour.\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Sofia,\n\nSorry for the login trouble. I see the resets went through on our end, so this looks like a caching issue on Hiver Shared Inbox's side. Could you try logging in from an incognito window? If that still fails, I'll manually reset the account flag and send you a fresh temporary password within the hour.\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E021",
+        "E024",
+        "E019"
+      ],
+      "fact_coverage": 1.0,
+      "semantic_similarity": 0.92,
+      "llm_judge": {
+        "scores": {
+          "relevance": 2,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 4
+        },
+        "average_1_5": 3.8,
+        "normalized_0_1": 0.7,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.826
+    },
+    {
+      "id": "E004",
+      "category": "billing_refund",
+      "subject": "Refund request for Hiver Analytics - Order HV-23507",
+      "incoming_email": "Hi team,\n\nI was charged twice for my Hiver Analytics subscription this month (order HV-23507). Could you please refund the duplicate charge of $149? I've attached my bank statement showing both charges on 2026-05-16.\n\nThanks,\nMarco",
+      "reference_reply": "Hi Marco,\n\nThanks for flagging this, and sorry for the trouble. I checked order HV-23507 and can confirm you were double-billed $149 on 2026-05-16. I've refunded the duplicate charge -- it should show up on your statement in 3-5 business days. Let me know if it doesn't land by then.\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Marco,\n\nThanks for flagging this, and sorry for the trouble. I checked order HV-23507 and can confirm you were double-billed $149 on 2026-05-16. I've refunded the duplicate charge -- it should show up on your statement in 3-5 business days. Let me know if it doesn't land by then.\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E005",
+        "E002",
+        "E006"
+      ],
+      "fact_coverage": 1.0,
+      "semantic_similarity": 1.0,
+      "llm_judge": {
+        "scores": {
+          "relevance": 2,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 4
+        },
+        "average_1_5": 3.8,
+        "normalized_0_1": 0.7,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.85
+    },
+    {
+      "id": "E041",
+      "category": "feature_request",
+      "subject": "Feature request: dark mode in Hiver Analytics",
+      "incoming_email": "Hello,\n\nOur team of 20 would really benefit from dark mode in Hiver Analytics -- right now we have to do this manually which is slowing us down. Is this on your roadmap?\n\nThanks,\nTom",
+      "reference_reply": "Hi Tom,\n\nThanks for the suggestion -- dark mode comes up often and I've logged your request with our product team, referencing your 20-person team's use case. It's not on the immediate roadmap, but I'll email you directly if it ships. In the meantime, a workaround some customers use is combining existing automation rules to approximate this.\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Tom,\n\nThanks for the suggestion -- shared drafts comes up often and I've logged your request with our product team, referencing your 50-person team's use case. It's not on the immediate roadmap, but I'll email you directly if it ships. In the meantime, a workaround some customers use is combining existing automation rules to approximate this.\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E039",
+        "E038",
+        "E040"
+      ],
+      "fact_coverage": 0.0,
+      "semantic_similarity": 0.807,
+      "llm_judge": {
+        "scores": {
+          "relevance": 2,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 4
+        },
+        "average_1_5": 3.8,
+        "normalized_0_1": 0.7,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.592
+    },
+    {
+      "id": "E031",
+      "category": "cancellation",
+      "subject": "I want to cancel my Hiver Analytics subscription",
+      "incoming_email": "Hi,\n\nWe've decided to cancel our Hiver Analytics subscription (order HV-43175) effective end of this billing cycle. Please confirm cancellation and let me know if there's anything else I need to do.\n\nRegards,\nAisha",
+      "reference_reply": "Hi Aisha,\n\nSorry to see you go. I've scheduled the cancellation for order HV-43175 to take effect at the end of your current billing cycle, so you'll keep access until then and won't be charged again. If you change your mind before then, just reply here and I can reverse it. Would you mind sharing why you're leaving, so we can improve?\n\nBest,\nSupport Team",
+      "generated_reply": "Hi Aisha,\n\nSorry to see you go. I've scheduled the cancellation for order HV-43175 to take effect at the end of your current billing cycle, so you'll keep access until then and won't be charged again. If you change your mind before then, just reply here and I can reverse it. Would you mind sharing why you're leaving, so we can improve?\n\nBest,\nSupport Team",
+      "generation_mode": "mock",
+      "retrieved_example_ids": [
+        "E032",
+        "E033",
+        "E035"
+      ],
+      "fact_coverage": 1.0,
+      "semantic_similarity": 1.0,
+      "llm_judge": {
+        "scores": {
+          "relevance": 4,
+          "correctness": 4,
+          "tone": 5,
+          "completeness": 4,
+          "actionability": 4
+        },
+        "average_1_5": 4.2,
+        "normalized_0_1": 0.8,
+        "reasoning": "Heuristic mock judge (no ANTHROPIC_API_KEY set) -- structural approximation only.",
+        "mode": "mock"
+      },
+      "composite_score": 0.9
+    }
+  ]
+}

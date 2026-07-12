@@ -1,0 +1,72 @@
+{
+  "n": 8,
+  "spearman_rho": 0.945,
+  "p_value": 0.0004,
+  "interpretation": "Positive correlation between the composite metric and human judgment on this gold set",
+  "rows": [
+    {
+      "note": "good: correct facts, right tone, resolved",
+      "human_score_1_5": 5,
+      "composite_score_0_1": 0.835,
+      "fact_coverage": 1.0,
+      "semantic_similarity": 0.948,
+      "llm_judge_normalized": 0.7
+    },
+    {
+      "note": "plausible-but-wrong: right structure/tone, wrong order id and amount",
+      "human_score_1_5": 2,
+      "composite_score_0_1": 0.515,
+      "fact_coverage": 0.0,
+      "semantic_similarity": 0.716,
+      "llm_judge_normalized": 0.6
+    },
+    {
+      "note": "off-topic/generic: ignores the actual question entirely",
+      "human_score_1_5": 1,
+      "composite_score_0_1": 0.447,
+      "fact_coverage": 0.0,
+      "semantic_similarity": 0.322,
+      "llm_judge_normalized": 0.7
+    },
+    {
+      "note": "unprofessional/rude tone, dismissive, no real action",
+      "human_score_1_5": 1,
+      "composite_score_0_1": 0.39,
+      "fact_coverage": 0.0,
+      "semantic_similarity": 0.632,
+      "llm_judge_normalized": 0.4
+    },
+    {
+      "note": "just restates the problem, no resolution or next step",
+      "human_score_1_5": 2,
+      "composite_score_0_1": 0.583,
+      "fact_coverage": 0.5,
+      "semantic_similarity": 0.277,
+      "llm_judge_normalized": 0.8
+    },
+    {
+      "note": "good: accurate, on-topic, offers next step",
+      "human_score_1_5": 5,
+      "composite_score_0_1": 0.684,
+      "fact_coverage": 0.5,
+      "semantic_similarity": 0.782,
+      "llm_judge_normalized": 0.7
+    },
+    {
+      "note": "wordy, vague, never actually confirms whether it's logged/on roadmap",
+      "human_score_1_5": 2,
+      "composite_score_0_1": 0.654,
+      "fact_coverage": 0.5,
+      "semantic_similarity": 0.679,
+      "llm_judge_normalized": 0.7
+    },
+    {
+      "note": "good: accurate, respects the actual deadline, clear",
+      "human_score_1_5": 5,
+      "composite_score_0_1": 0.853,
+      "fact_coverage": 1.0,
+      "semantic_similarity": 0.843,
+      "llm_judge_normalized": 0.8
+    }
+  ]
+}

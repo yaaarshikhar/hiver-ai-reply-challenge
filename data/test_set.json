@@ -1,0 +1,160 @@
+[
+  {
+    "category": "general_inquiry",
+    "subject": "Question about Hiver Chat integrations",
+    "body": "Hi,\n\nDoes Hiver Chat integrate with Slack and Salesforce? We're evaluating tools for our 20-person support team and this is a key requirement.\n\nThanks,\nPriya",
+    "reply": "Hi Priya,\n\nYes -- Hiver Chat has native integrations for both Slack and Salesforce, so your 20-person team can get ticket alerts in Slack and sync customer records with Salesforce automatically. I'd be happy to set up a quick demo of both if that helps with your evaluation.\n\nBest,\nSupport Team",
+    "tags": {
+      "seats": "20"
+    },
+    "id": "E051"
+  },
+  {
+    "category": "billing_refund",
+    "subject": "Refund request for Hiver Chat - Order HV-16499",
+    "body": "Hi team,\n\nI was charged twice for my Hiver Chat subscription this month (order HV-16499). Could you please refund the duplicate charge of $29? I've attached my bank statement showing both charges on 2026-01-27.\n\nThanks,\nPriya",
+    "reply": "Hi Priya,\n\nThanks for flagging this, and sorry for the trouble. I checked order HV-16499 and can confirm you were double-billed $29 on 2026-01-27. I've refunded the duplicate charge -- it should show up on your statement in 3-5 business days. Let me know if it doesn't land by then.\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-16499",
+      "amount": "29",
+      "date": "2026-01-27"
+    },
+    "id": "E003"
+  },
+  {
+    "category": "billing_upgrade",
+    "subject": "Question about upgrading my Hiver Chat plan",
+    "body": "Hello,\n\nWe're currently on the Pro plan for Hiver Chat and want to move to Enterprise for our team of 50 people. What's the price difference and can we prorate the current billing cycle?\n\nRegards,\nTom",
+    "reply": "Hi Tom,\n\nHappy to help you move to Enterprise. For 50 seats, Enterprise is billed per seat/month and any upgrade is prorated automatically -- you'll only pay the difference for the remaining days in this cycle. I've sent a plan comparison to your inbox; reply here once you're ready and I'll process the upgrade same day.\n\nBest,\nSupport Team",
+    "tags": {
+      "seats": "50"
+    },
+    "id": "E010"
+  },
+  {
+    "category": "feature_request",
+    "subject": "Feature request: custom SLA timers in Hiver Analytics",
+    "body": "Hello,\n\nOur team of 12 would really benefit from custom SLA timers in Hiver Analytics -- right now we have to do this manually which is slowing us down. Is this on your roadmap?\n\nThanks,\nWei",
+    "reply": "Hi Wei,\n\nThanks for the suggestion -- custom SLA timers comes up often and I've logged your request with our product team, referencing your 12-person team's use case. It's not on the immediate roadmap, but I'll email you directly if it ships. In the meantime, a workaround some customers use is combining existing automation rules to approximate this.\n\nBest,\nSupport Team",
+    "tags": {
+      "feature": "custom SLA timers",
+      "seats": "12"
+    },
+    "id": "E042"
+  },
+  {
+    "category": "data_export",
+    "subject": "Need to export all Hiver Automations data before 2026-04-2",
+    "body": "Hello,\n\nWe need a full export of our email threads and analytics from Hiver Automations before 2026-04-2 for an internal audit. What's the process and how long does it take?\n\nPriya",
+    "reply": "Hi Priya,\n\nI've started a full data export for your account covering email threads and analytics. It typically takes 24-48 hours to generate, well within your 2026-04-2 deadline, and I'll email you a secure download link as soon as it's ready.\n\nBest,\nSupport Team",
+    "tags": {
+      "deadline": "2026-04-2"
+    },
+    "id": "E056"
+  },
+  {
+    "category": "billing_refund",
+    "subject": "Refund request for Hiver Analytics - Order HV-61750",
+    "body": "Hi team,\n\nI was charged twice for my Hiver Analytics subscription this month (order HV-61750). Could you please refund the duplicate charge of $19? I've attached my bank statement showing both charges on 2026-01-27.\n\nThanks,\nAisha",
+    "reply": "Hi Aisha,\n\nThanks for flagging this, and sorry for the trouble. I checked order HV-61750 and can confirm you were double-billed $19 on 2026-01-27. I've refunded the duplicate charge -- it should show up on your statement in 3-5 business days. Let me know if it doesn't land by then.\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-61750",
+      "amount": "19",
+      "date": "2026-01-27"
+    },
+    "id": "E001"
+  },
+  {
+    "category": "escalation_complaint",
+    "subject": "Very unhappy with Hiver Shared Inbox support response time",
+    "body": "Hi,\n\nThis is the third time I'm writing in about the same issue with Hiver Shared Inbox and it's been 7 days without resolution. This is affecting our 20-person team's daily work. I need this escalated immediately.\n\nPriya",
+    "reply": "Hi Priya,\n\nI'm sorry -- 7 days without resolution isn't acceptable, and I understand the impact on your 20-person team. I've escalated this to our senior support lead, who will personally follow up within 4 hours with a fix or a clear timeline. I'm also flagging the delay internally so this doesn't happen again.\n\nBest,\nSupport Team",
+    "tags": {
+      "days": "7",
+      "seats": "20"
+    },
+    "id": "E044"
+  },
+  {
+    "category": "shipping_delivery",
+    "subject": "Where is my order HV-67753?",
+    "body": "Hi,\n\nI ordered Hiver Analytics hardware kit on 2026-01-20 (order HV-67753) and it was supposed to arrive by 2026-05-1. It's been 3 days past that and I haven't received any update.\n\nDaniel",
+    "reply": "Hi Daniel,\n\nApologies for the delay on order HV-67753. I checked with our logistics partner and there was a regional delay -- your package is now scheduled to arrive by 2026-01-10. I've also added a $10 credit to your account for the inconvenience. You'll get a tracking update by email today.\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-67753",
+      "deadline": "2026-05-1",
+      "date": "2026-01-20"
+    },
+    "id": "E014"
+  },
+  {
+    "category": "bug_report",
+    "subject": "Hiver Shared Inbox automation rule stopped working",
+    "body": "Hi team,\n\nOur auto-assignment rule in Hiver Shared Inbox was working fine until yesterday, but since 2026-05-10 incoming emails aren't being routed to the right agent anymore. This is affecting our whole 50-person team.\n\nRaj",
+    "reply": "Hi Raj,\n\nThanks for the detailed report -- I can confirm there was a brief issue with the automation engine starting 2026-05-10 that affected rule routing for some accounts, including yours. Our engineering team has since fixed it and confirmed your rules are routing correctly again. Could you double check on your end and let us know if anything's still off for your 50-person team?\n\nBest,\nSupport Team",
+    "tags": {
+      "date": "2026-05-10",
+      "seats": "50"
+    },
+    "id": "E026"
+  },
+  {
+    "category": "billing_upgrade",
+    "subject": "Question about upgrading my Hiver Shared Inbox plan",
+    "body": "Hello,\n\nWe're currently on the Pro plan for Hiver Shared Inbox and want to move to Enterprise for our team of 35 people. What's the price difference and can we prorate the current billing cycle?\n\nRegards,\nSofia",
+    "reply": "Hi Sofia,\n\nHappy to help you move to Enterprise. For 35 seats, Enterprise is billed per seat/month and any upgrade is prorated automatically -- you'll only pay the difference for the remaining days in this cycle. I've sent a plan comparison to your inbox; reply here once you're ready and I'll process the upgrade same day.\n\nBest,\nSupport Team",
+    "tags": {
+      "seats": "35"
+    },
+    "id": "E008"
+  },
+  {
+    "category": "account_access",
+    "subject": "Can't log in to my Hiver Automations account",
+    "body": "Hello,\n\nI keep getting an 'invalid credentials' error when logging into Hiver Automations, even after resetting my password twice today. My email on file is elena@company.com. Can someone help?\n\nThanks,\nElena",
+    "reply": "Hi Elena,\n\nSorry for the login trouble. I see the resets went through on our end, so this looks like a caching issue on Hiver Automations's side. Could you try logging in from an incognito window? If that still fails, I'll manually reset the account flag and send you a fresh temporary password within the hour.\n\nBest,\nSupport Team",
+    "tags": {},
+    "id": "E020"
+  },
+  {
+    "category": "account_access",
+    "subject": "Can't log in to my Hiver Analytics account",
+    "body": "Hello,\n\nI keep getting an 'invalid credentials' error when logging into Hiver Analytics, even after resetting my password twice today. My email on file is sofia@company.com. Can someone help?\n\nThanks,\nSofia",
+    "reply": "Hi Sofia,\n\nSorry for the login trouble. I see the resets went through on our end, so this looks like a caching issue on Hiver Analytics's side. Could you try logging in from an incognito window? If that still fails, I'll manually reset the account flag and send you a fresh temporary password within the hour.\n\nBest,\nSupport Team",
+    "tags": {},
+    "id": "E023"
+  },
+  {
+    "category": "billing_refund",
+    "subject": "Refund request for Hiver Analytics - Order HV-23507",
+    "body": "Hi team,\n\nI was charged twice for my Hiver Analytics subscription this month (order HV-23507). Could you please refund the duplicate charge of $149? I've attached my bank statement showing both charges on 2026-05-16.\n\nThanks,\nMarco",
+    "reply": "Hi Marco,\n\nThanks for flagging this, and sorry for the trouble. I checked order HV-23507 and can confirm you were double-billed $149 on 2026-05-16. I've refunded the duplicate charge -- it should show up on your statement in 3-5 business days. Let me know if it doesn't land by then.\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-23507",
+      "amount": "149",
+      "date": "2026-05-16"
+    },
+    "id": "E004"
+  },
+  {
+    "category": "feature_request",
+    "subject": "Feature request: dark mode in Hiver Analytics",
+    "body": "Hello,\n\nOur team of 20 would really benefit from dark mode in Hiver Analytics -- right now we have to do this manually which is slowing us down. Is this on your roadmap?\n\nThanks,\nTom",
+    "reply": "Hi Tom,\n\nThanks for the suggestion -- dark mode comes up often and I've logged your request with our product team, referencing your 20-person team's use case. It's not on the immediate roadmap, but I'll email you directly if it ships. In the meantime, a workaround some customers use is combining existing automation rules to approximate this.\n\nBest,\nSupport Team",
+    "tags": {
+      "feature": "dark mode",
+      "seats": "20"
+    },
+    "id": "E041"
+  },
+  {
+    "category": "cancellation",
+    "subject": "I want to cancel my Hiver Analytics subscription",
+    "body": "Hi,\n\nWe've decided to cancel our Hiver Analytics subscription (order HV-43175) effective end of this billing cycle. Please confirm cancellation and let me know if there's anything else I need to do.\n\nRegards,\nAisha",
+    "reply": "Hi Aisha,\n\nSorry to see you go. I've scheduled the cancellation for order HV-43175 to take effect at the end of your current billing cycle, so you'll keep access until then and won't be charged again. If you change your mind before then, just reply here and I can reverse it. Would you mind sharing why you're leaving, so we can improve?\n\nBest,\nSupport Team",
+    "tags": {
+      "order": "HV-43175"
+    },
+    "id": "E031"
+  }
+]
